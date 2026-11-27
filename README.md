@@ -1,5 +1,7 @@
 # substate
 
+> **Status: archived.** substate 0.1.0 is complete and tested, but it is no longer developed: it was extracted from a production subscription service as a standalone library, and that need has passed. The code stays available under the MIT license. Known limitation: payment idempotency in the storage protocol is a check-then-act race, see #11.
+
 Subscription lifecycle for Python: trials, renewals, grace periods, promo codes and referrals, lifted out of your application into a core you can actually test.
 
 [![CI](https://github.com/umbrella-at/substate/actions/workflows/ci.yml/badge.svg)](https://github.com/umbrella-at/substate/actions/workflows/ci.yml)
